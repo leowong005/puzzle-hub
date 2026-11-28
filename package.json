@@ -1,0 +1,15 @@
+{
+  "name": "puzzle-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "方塊逃脫・數獨・數織・數迴・Blokus：靜態網頁，加上 Blokus 連線對戰用的小型伺服器",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
